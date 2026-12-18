@@ -409,7 +409,7 @@
 - [pdftk](https://www.pdflabs.com/tools/pdftk-the-pdf-toolkit) - PDFtk is a simple tool for doing everyday things with PDF documents. 🪟 🍎 🐧
 - [PDFluent](https://pdfluent.com/download/) - Offline PDF editor for forms, OCR, redaction, signatures, conversion, and page management on Windows and macOS. 🪟 🍎
 - [OffPDF](https://offpdf.com) - Private, offline PDF toolbox for organizing, converting, compressing, OCR, and more. 🪟 🍎 [🟢](https://github.com/McanKul/offpdf)
-- [Eno PDF](https://enopdf.com/) - PDF reader with OCR, multi-PDF search, table → chart conversion, notes, & AI chat w/ visual citations. 🪟 🍎 🐧
+- [Eno PDF](https://enopdf.com/) - A PDF reader for people that work with complex documents. Speed and privacy are core. 🪟 🍎 🐧
 
 ## Finance
 
